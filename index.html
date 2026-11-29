@@ -15,6 +15,45 @@ input,select,textarea{background:#171329;color:white;border:1px solid #b08a4a;bo
 .item,.bird-card{background:linear-gradient(145deg,#241832,#0e1226);border:1px solid #b18a40}.bird-photo,.profile-photo{border:2px solid var(--gold);box-shadow:0 0 12px #9b4dff55}.bottom{background:linear-gradient(90deg,#080817f8,#241333f8,#080817f8);border-top:2px solid var(--gold);box-shadow:0 -5px 20px #0009}.bottom button.active{color:var(--gold2);background:linear-gradient(145deg,#6b2b91,#241035);border:1px solid var(--gold);box-shadow:0 0 15px #c14cff}
 .quick-fab{background:linear-gradient(145deg,#f5d46c,#a86b18);color:#180e20;border:2px solid #fff0ad}.quick-sheet{background:linear-gradient(160deg,#30203d,#151321);border:2px solid var(--gold)}.quick-option.purple{background:#302044;border:1px solid #a76be0}.quick-option.pink{background:#382032;border:1px solid #c05282}.quick-option.amber{background:#3b3024;border:1px solid #d6a348}
 @media(min-width:600px){.home-grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:360px){.home-grid{gap:6px}.home-tile{min-height:92px;padding:8px 3px}.home-tile strong{font-size:10px}.stats-ribbon small{font-size:9px}.stats-ribbon b{font-size:19px}.brand-word{font-size:28px}}
+</style><style>
+/* MY-LOFT approved visual refresh: gold beveled frames, violet glow, compact mobile dashboard */
+:root{--gold:#f6cf61;--gold2:#fff1b8;--violet:#a33cff;--panel:#10091e}
+body{background:radial-gradient(ellipse at 50% 0%,#32104d 0%,#10091e 34%,#03050d 82%);background-attachment:fixed}
+.top{min-height:66px;background:linear-gradient(90deg,#070610f5,#251039f5,#070610f5);border-bottom:2px solid #e8bb4d;box-shadow:0 5px 20px #a23aff45}
+.brand{font-size:25px;text-shadow:0 0 8px #b85aff,0 2px 2px #000}
+.brand-hero{position:relative;border:2px solid #f4ce63;border-radius:22px;padding:16px 12px;background:radial-gradient(ellipse at 50% 0%,#4a2266 0%,#1b0d2c 48%,#080914 100%);box-shadow:inset 0 0 0 3px #64378c,0 0 0 2px #29143f,0 0 24px #b23dff55;overflow:hidden}
+.brand-hero:before,.section:before{content:"";position:absolute;inset:5px;border:1px solid #9c783c;border-radius:15px;pointer-events:none;opacity:.75}
+.brand-topline{min-height:100px}
+.brand-topline>span{font-size:clamp(42px,13vw,70px);filter:drop-shadow(0 0 10px #ad52ff)}
+.brand-word{font-size:clamp(30px,8vw,42px);color:#ffe7a0;text-shadow:0 2px 2px #000,0 0 15px #e7a73a}
+.brand-loft{font-size:19px;letter-spacing:9px;color:#fff0bd}
+.hero-welcome{border-top:1px solid #d5a846;padding:12px 4px 2px}
+.hero-welcome>b{font-size:15px;color:#fff0c2}
+.hero-add{border:2px solid #fff0b5;box-shadow:0 0 12px #b84cff88;font-weight:900}
+.stats-ribbon{border:2px solid #a98745;border-radius:19px;background:linear-gradient(145deg,#251238,#0a0917 72%);box-shadow:inset 0 0 0 2px #583875,0 0 17px #a43bff55}
+.stats-ribbon div{padding:13px 2px;border-left:1px solid #735b82}
+.stats-ribbon b{font-size:25px;color:#ffe39a;text-shadow:0 0 8px #b85aff}
+.section{position:relative;border:2px solid #c39a49;border-radius:20px;background:linear-gradient(145deg,#251437 0%,#100b20 68%,#080914 100%);box-shadow:inset 0 0 0 3px #59377888,0 0 15px #8f35d833;padding:16px 13px}
+.section h2{font-size:19px;text-align:center;color:#ffe6a1;text-shadow:0 0 9px #b34cff}
+.home-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.home-tile{position:relative;min-height:112px;border:2px solid #d4aa4d;border-radius:17px;background:linear-gradient(145deg,#38204d 0%,#170e2a 54%,#090b18 100%);box-shadow:inset 0 0 0 2px #754c91, inset 0 0 18px #9b3bff22,0 5px 12px #000b;padding:11px 4px;gap:9px}
+.home-tile:after{content:"";position:absolute;inset:4px;border:1px solid #b68d43;border-radius:12px;pointer-events:none;opacity:.55}
+.home-tile .ico{font-size:37px;filter:drop-shadow(0 2px 3px #000) drop-shadow(0 0 7px #e4b84b)}
+.home-tile strong{font-size:12px;line-height:1.45;color:#fff5dc;text-shadow:0 1px 2px #000}
+.stat{background:linear-gradient(145deg,#28173a,#100c1e);border:1px solid #9b7742}
+.item,.bird-card{border:1.5px solid #c39b4d;background:linear-gradient(145deg,#2a183b,#100d20);box-shadow:inset 0 0 0 1px #603a7c}
+input,select,textarea{border:1.5px solid #bd9448;background:#171027;box-shadow:inset 0 2px 5px #0008}
+button{border:1.5px solid #d2a84e;box-shadow:inset 0 1px 0 #ffffff30,0 3px 8px #0008}
+.bottom{height:auto;min-height:76px;background:linear-gradient(90deg,#080712f8,#261139f8,#080712f8);border-top:2px solid #d5aa4c;box-shadow:0 -5px 20px #000b;padding-top:8px}
+.bottom button{font-size:11px;font-weight:800}
+.bottom button.active{border:2px solid #f4d16a;box-shadow:0 0 14px #b53dff,inset 0 0 10px #b53dff66;background:linear-gradient(145deg,#68278e,#241034);transform:translateY(-5px);min-height:58px}
+.quick-fab{top:auto;bottom:calc(91px + env(safe-area-inset-bottom));left:15px;width:55px;height:55px;border-radius:50%;font-size:32px;box-shadow:0 0 18px #b63cff}
+.quick-overlay{align-items:center;padding:14px;background:#02020bdc;backdrop-filter:blur(5px)}
+.quick-sheet{border:2px solid #d6ad54;border-radius:25px;background:linear-gradient(155deg,#321847,#100b20 78%);box-shadow:0 0 0 3px #60377d,0 0 30px #b43cff66}
+.quick-option{border:2px solid #b78b43;box-shadow:inset 0 0 0 2px #5a3478,0 4px 10px #0008;font-size:17px}
+.photo-preview{max-width:170px;max-height:170px;border-radius:15px;border:2px solid #eac45d;box-shadow:0 0 14px #a33cff}
+@media(min-width:600px){.home-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:380px){.home-tile{min-height:96px}.home-tile .ico{font-size:31px}.home-tile strong{font-size:10px}.brand-topline{min-height:82px}.stats-ribbon b{font-size:21px}}
 </style></head>
 <body>
 <header class="top"><div><div class="brand">👑 MY - LOFT</div><div class="tag">إدارة حمامك باحترافية</div></div><button class="pill" onclick="show('home')">⌂ الرئيسية</button></header><button class="quick-fab" aria-label="إضافة سريعة" onclick="openQuickAdd()">+</button>
