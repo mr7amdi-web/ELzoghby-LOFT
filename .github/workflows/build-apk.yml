@@ -1,53 +1,47 @@
-name: Build ELzoghby LOFT APK
+name: Build MY - LOFT APK
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
+      - "feature/**"
 
 permissions:
   contents: read
 
 jobs:
-  build:
+  test-and-build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout source
         uses: actions/checkout@v4
-
-      - name: Setup Node
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-
+          cache: npm
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
-
-      - name: Extract project
-        run: |
-          unzip -q ELzoghby-LOFT-Android-Project.zip -d /tmp/loft
-          cd /tmp/loft/ELzoghby-LOFT-Android-Project
-          cp -r www package.json capacitor.config.json "$GITHUB_WORKSPACE"/
-
+          java-version: "21"
       - name: Install dependencies
         run: npm install
-      - name: Install TypeScript
-        run: npm install -D typescript@5.9.3
+      - name: Run tests
+        run: npm test
+      - name: Build web app
+        run: npm run build
       - name: Add Android platform
         run: npx cap add android
-
-      - name: Sync Android
+      - name: Sync Android project
         run: npx cap sync android
-
-      - name: Build APK
+      - name: Build debug APK
         working-directory: android
         run: chmod +x gradlew && ./gradlew assembleDebug
-
-      - name: Upload APK
+      - name: Upload installable APK
         uses: actions/upload-artifact@v4
         with:
-          name: ELzoghby-LOFT-APK
+          name: MY-LOFT-1.1.1-debug-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
