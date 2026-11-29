@@ -54,6 +54,52 @@ button{border:1.5px solid #d2a84e;box-shadow:inset 0 1px 0 #ffffff30,0 3px 8px #
 .photo-preview{max-width:170px;max-height:170px;border-radius:15px;border:2px solid #eac45d;box-shadow:0 0 14px #a33cff}
 @media(min-width:600px){.home-grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:380px){.home-tile{min-height:96px}.home-tile .ico{font-size:31px}.home-tile strong{font-size:10px}.brand-topline{min-height:82px}.stats-ribbon b{font-size:21px}}
+</style><style id="reference-design-v2">
+:root{--bg:#17161c;--panel:#211f29;--panel2:#292633;--gold:#e8d18b;--gold2:#f4e5b5;--violet:#8660a5;--muted:#bdb8c7;--text:#f5f1f7}
+html,body{background:#17161c!important;color:var(--text)}
+body{background:linear-gradient(145deg,#1b1920,#141319 70%)!important;padding-bottom:calc(94px + env(safe-area-inset-bottom))}
+.top{min-height:82px;padding:12px 14px;background:#19171e!important;border-bottom:1px solid #76558f!important;box-shadow:none!important}
+.brand{font-family:Tahoma,Arial,sans-serif;font-size:clamp(21px,5.8vw,29px);letter-spacing:0;color:#ead69a!important;text-shadow:none!important}
+.tag{font-size:12px;color:#d0c9d7!important}
+.pill{border:1px solid #8d74a0!important;border-radius:16px!important;background:#182849!important;color:#fff!important;padding:12px 14px!important}
+.wrap{padding:16px 14px 25px;max-width:780px}
+.brand-hero{border:1px solid #8d63a7!important;border-radius:25px!important;padding:20px 16px!important;background:linear-gradient(110deg,#29212fdd,#241d2ddd)!important;box-shadow:0 0 18px #70428a30!important;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+.brand-hero:before{display:none!important}
+.brand-topline{min-height:145px;justify-content:flex-start!important;gap:12px!important}
+.brand-topline>span{font-size:clamp(46px,13vw,68px)!important;opacity:.72;filter:none!important}
+.brand-word{font-size:clamp(30px,8vw,43px)!important;letter-spacing:0!important;color:#e9d49b!important;text-shadow:none!important}
+.brand-loft{font-size:15px!important;letter-spacing:5px!important;color:#d8c9e8!important}
+.brand-topline small{font-size:11px;color:#d4c7d8}
+.hero-welcome{border-top:0!important;margin-top:6px!important;padding-top:8px!important;display:flex;flex-direction:column;align-items:flex-start!important;gap:8px!important}
+.hero-welcome>b{font-size:clamp(22px,6vw,32px)!important;color:#f0dfac!important}
+.greeting{font-size:15px!important;color:#e7d49e!important}
+.hero-add{background:#2a503f!important;border:1px solid #5c9b79!important;color:#d7f0df!important;border-radius:25px!important;box-shadow:none!important}
+.stats-ribbon{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin:18px 0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.stats-ribbon div{border:1px solid #665775!important;border-radius:22px!important;background:#211f28!important;padding:17px 10px!important;min-height:112px}
+.stats-ribbon div:last-child{border-left:1px solid #665775!important}
+.stats-ribbon small{font-size:13px!important;color:#c8c1d0!important}
+.stats-ribbon b{font-size:34px!important;color:#f0d991!important;text-shadow:none!important}
+.section{border:1px solid #51445f!important;border-radius:22px!important;background:#211f28!important;box-shadow:none!important;padding:18px 15px!important}
+.section:before{display:none!important}
+.section h2{font-size:22px!important;text-align:right!important;color:#ead79f!important;text-shadow:none!important;margin-bottom:16px!important}
+.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}
+.home-tile{min-height:155px!important;border:1px solid #705a84!important;border-radius:24px!important;background:#25222d!important;box-shadow:none!important;padding:18px 10px!important;gap:13px!important}
+.home-tile:after{display:none!important}
+.home-tile .ico{font-size:39px!important;filter:none!important}
+.home-tile strong{font-size:16px!important;color:#f5f0f6!important;text-shadow:none!important}
+.stat{background:#292631!important;border:1px solid #594d67!important;border-radius:16px!important}
+.stat b{color:#f0d991!important}
+input,select,textarea{background:#1a1921!important;border:1px solid #685579!important;border-radius:13px!important;color:#fff!important;box-shadow:none!important}
+button{box-shadow:none!important}
+.item,.bird-card{background:#25222d!important;border:1px solid #695779!important;box-shadow:none!important;border-radius:17px!important}
+.bottom{min-height:82px!important;background:#1b1920!important;border-top:1px solid #86639c!important;box-shadow:none!important;padding:7px 5px calc(7px + env(safe-area-inset-bottom))!important}
+.bottom button{font-size:11px!important;color:#d6d0dc!important;border:1px solid transparent!important;background:transparent!important}
+.bottom button.active{min-height:70px!important;transform:translateY(-5px)!important;border:1px solid #d5bd7e!important;border-radius:24px!important;background:#30263c!important;color:#f1dfa8!important;box-shadow:none!important}
+.quick-fab{bottom:calc(96px + env(safe-area-inset-bottom))!important;top:auto!important;background:#e6d18f!important;color:#251e2b!important;border:1px solid #fff0c2!important;box-shadow:0 3px 10px #0007!important}
+.quick-sheet{background:#25222d!important;border:1px solid #9a7cac!important;border-radius:24px!important;box-shadow:none!important}
+.quick-option{border:1px solid #766187!important;border-radius:17px!important;box-shadow:none!important}
+@media(min-width:600px){.home-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:380px){.home-tile{min-height:130px!important}.home-tile strong{font-size:14px!important}.stats-ribbon b{font-size:30px!important}.brand-hero{min-height:235px}}
 </style></head>
 <body>
 <header class="top"><div><div class="brand">👑 MY - LOFT</div><div class="tag">إدارة حمامك باحترافية</div></div><button class="pill" onclick="show('home')">⌂ الرئيسية</button></header><button class="quick-fab" aria-label="إضافة سريعة" onclick="openQuickAdd()">+</button>
