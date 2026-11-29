@@ -3,7 +3,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 const config: CapacitorConfig = {
   appId: 'com.myloft.app',
   appName: 'MY - LOFT',
-  webDir: 'dist',
+  webDir: 'www',
   bundledWebRuntime: false,
   plugins: {
     CapacitorSQLite: {
